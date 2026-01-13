@@ -1,0 +1,316 @@
+{
+    "variables": [
+ {
+            "group_name": "sex",
+            "name": "sex",
+            "type": "binary",
+            "values": [
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "relation",
+            "name": "relation",
+            "type": "categorical",
+            "values": [
+                1,2,3,4,0,5,6,7
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "orphan",
+            "name": "orphan",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "birthcert",
+            "name": "birthcert",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "school",
+            "name": "school",
+            "type": "binary",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "pregnant",
+            "name": "pregnant",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "mc_booklet",
+            "name": "mc_booklet",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+
+        },
+        {
+            "group_name": "anc4_p",
+            "name": "anc4_p",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "skilleda",
+            "name": "skilleda",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "ex_bfeed",
+            "name": "ex_bfeed",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "fplan",
+            "name": "fplan",
+            "type": "binary",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "penta1",
+            "name": "penta1",
+            "type": "binary",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "penta3",
+            "name": "penta3",
+            "type": "binary",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "measles9",
+            "name": "measles9",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "full_immun",
+            "name": "full_immun",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "vitamina",
+            "name": "vitamina",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "food_3",
+            "name": "food_3",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "smalnaur",
+            "name": "smalnaur",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+          {
+            "group_name": "modmalna",
+            "name": "modmalna",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+          {
+            "group_name": "llin",
+            "name": "llin",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "kchronici",
+            "name": "kchronici",
+            "type": "categorical",
+            "values": [1,0,2],
+            "always_observed": true
+        },
+        {
+            "group_name": "cough",
+            "name": "cough",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "hivstatus",
+            "name": "hivstatus",
+            "type": "categorical",
+            "values": [
+                0,
+                1,
+                2
+            ],
+            "always_observed": true
+        },
+        {
+            "group_name": "disability",
+            "name": "disability",
+            "type": "categorical",
+            "values": [1,0,2],
+            "always_observed": true
+        },
+        {
+            "group_name": "event",
+            "name": "event",
+            "type": "categorical",
+            "values": [1,2,3,4,5,6],
+            "always_observed": true
+
+        },
+        {
+            "group_name": "safewater",
+            "name": "safewater",
+            "type": "categorical",
+            "values": [0,2,1],
+            "always_observed": true
+
+        },
+       {
+            "group_name": "watertre",
+            "name": "watertre",
+            "type": "categorical",
+            "values": [0,2,1],
+            "always_observed": true
+
+        },
+          {
+            "group_name": "handwash",
+            "name": "waterthandwashre",
+            "type": "categorical",
+            "values": [0,2,1],
+            "always_observed": true
+
+        },
+
+        {
+            "group_name": "latuse_r",
+            "name": "latuse_r",
+            "type": "categorical",
+            "values": [0,2,1],
+            "always_observed": true
+
+        },
+
+{
+            "group_name": "refused",
+            "name": "refused",
+            "type": "categorical",
+            "values": [0,2,1],
+            "always_observed": true
+
+        },{
+            "group_name": "age_numeric",
+            "name": "age_numeric",
+            "type": "categorical",
+            "values": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49],
+            "always_observed": true
+
+        }
+
+    ]
+}
